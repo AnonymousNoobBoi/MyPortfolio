@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Blue VR Simulator - Quest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div style="width: 100%; min-height: 100vh; background: #f6e7c1; font-family: Nunito, sans-serif; color: #3b2614">
+
+<nav class="wood" style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 32px; border-width: 0 0 4px 0">
+<a href="index.html#top" class="px navlink" style="font-size: 28px; font-weight: 700; letter-spacing: 1px">SHAO JIE</a>
+<div class="px" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 20px">
+<a href="index.html#about" class="navlink">Profile</a>
+<a href="index.html#skills" class="navlink">Inventory</a>
+<a href="index.html#projects" class="navlink">Quest Board</a>
+<a href="index.html#journal" class="navlink">Journal</a>
+<a href="index.html#mailbox" class="navlink">Mailbox</a>
+</div>
+</nav>
+
+<header style="position: relative; overflow: hidden; background: linear-gradient(180deg, #8fd3f4 0 55%, #a9def6 55% 78%, #c4e9f8 78% 100%); padding: 64px 24px 150px">
+<svg aria-hidden="true" width="120" height="48" viewBox="0 0 30 12" shape-rendering="crispEdges" style="position: absolute; top: 40px; left: 8%; display: block"><path fill="#8fb0c6" d="M12 0h2v1h-2zM18 0h2v1h-2zM11 1h1v1h-1zM20 1h1v1h-1zM6 2h5v1h-5zM21 2h4v1h-4zM5 3h1v1h-1zM25 3h1v1h-1zM4 4h1v1h-1zM26 4h1v1h-1zM3 5h1v1h-1zM27 5h1v1h-1zM3 6h1v1h-1zM27 6h1v1h-1zM3 7h1v1h-1zM28 7h1v1h-1zM3 8h1v1h-1zM27 8h1v1h-1zM3 9h1v1h-1zM27 9h1v1h-1zM4 10h23v1h-23z"></path><path fill="#d6e6f1" d="M14 0h4v1h-4zM12 1h8v1h-8zM11 2h7v1h-7zM6 3h11v1h-11zM21 3h4v1h-4zM5 4h7v1h-7zM13 4h3v1h-3zM20 4h5v1h-5zM4 5h8v1h-8zM14 5h1v1h-1zM19 5h1v1h-1zM22 5h2v1h-2zM4 6h8v1h-8zM19 6h1v1h-1zM21 6h2v1h-2zM4 7h3v1h-3zM9 7h2v1h-2zM18 7h2v1h-2zM4 8h2v1h-2zM9 8h2v1h-2zM4 9h23v1h-23z"></path><path fill="#ffffff" d="M18 2h3v1h-3zM17 3h4v1h-4zM12 4h1v1h-1zM16 4h4v1h-4zM25 4h1v1h-1zM12 5h2v1h-2zM15 5h4v1h-4zM20 5h2v1h-2zM24 5h3v1h-3zM12 6h7v1h-7zM20 6h1v1h-1zM23 6h4v1h-4zM7 7h2v1h-2zM11 7h7v1h-7zM20 7h8v1h-8zM6 8h3v1h-3zM11 8h16v1h-16z"></path></svg><svg aria-hidden="true" width="90" height="36" viewBox="0 0 30 12" shape-rendering="crispEdges" style="position: absolute; top: 90px; right: 14%; display: block"><path fill="#8fb0c6" d="M12 0h2v1h-2zM18 0h2v1h-2zM11 1h1v1h-1zM20 1h1v1h-1zM6 2h5v1h-5zM21 2h4v1h-4zM5 3h1v1h-1zM25 3h1v1h-1zM4 4h1v1h-1zM26 4h1v1h-1zM3 5h1v1h-1zM27 5h1v1h-1zM3 6h1v1h-1zM27 6h1v1h-1zM3 7h1v1h-1zM28 7h1v1h-1zM3 8h1v1h-1zM27 8h1v1h-1zM3 9h1v1h-1zM27 9h1v1h-1zM4 10h23v1h-23z"></path><path fill="#d6e6f1" d="M14 0h4v1h-4zM12 1h8v1h-8zM11 2h7v1h-7zM6 3h11v1h-11zM21 3h4v1h-4zM5 4h7v1h-7zM13 4h3v1h-3zM20 4h5v1h-5zM4 5h8v1h-8zM14 5h1v1h-1zM19 5h1v1h-1zM22 5h2v1h-2zM4 6h8v1h-8zM19 6h1v1h-1zM21 6h2v1h-2zM4 7h3v1h-3zM9 7h2v1h-2zM18 7h2v1h-2zM4 8h2v1h-2zM9 8h2v1h-2zM4 9h23v1h-23z"></path><path fill="#ffffff" d="M18 2h3v1h-3zM17 3h4v1h-4zM12 4h1v1h-1zM16 4h4v1h-4zM25 4h1v1h-1zM12 5h2v1h-2zM15 5h4v1h-4zM20 5h2v1h-2zM24 5h3v1h-3zM12 6h7v1h-7zM20 6h1v1h-1zM23 6h4v1h-4zM7 7h2v1h-2zM11 7h7v1h-7zM20 7h8v1h-8zM6 8h3v1h-3zM11 8h16v1h-16z"></path></svg>
+<div style="position: relative; max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<a href="index.html#projects" class="btn btn-alt" style="font-size: 18px">◂ Back to Quest Board</a>
+<div class="px" style="font-size: 20px; color: #3a2210">MAIN QUEST · VR</div>
+<h1 class="px" style="margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; color: #fff4d6; text-shadow: 4px 0 0 #3a2210, -4px 0 0 #3a2210, 0 4px 0 #3a2210, 0 -4px 0 #3a2210, 4px 4px 0 #3a2210, -4px 4px 0 #3a2210, 4px -4px 0 #3a2210, -4px -4px 0 #3a2210, 0 9px 0 #b5652a, 0 13px 0 #3a2210">Code Blue VR Simulator</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Multiplayer VR</span></div>
+</div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0"><svg aria-hidden="true" width="100%" height="108" shape-rendering="crispEdges" style="display: block"><defs><pattern id="qg0e" width="64" height="20" patternUnits="userSpaceOnUse"><g transform="scale(4)"><path fill="#2c5e1f" d="M3 0h1v1h-1zM8 0h2v1h-2zM1 1h2v1h-2zM4 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM12 1h2v1h-2zM0 2h1v1h-1zM5 2h2v1h-2zM11 2h1v1h-1zM14 2h2v1h-2z"></path><path fill="#8fd664" d="M3 1h1v1h-1zM8 1h2v1h-2zM1 2h2v1h-2zM4 2h1v1h-1zM7 2h1v1h-1zM10 2h1v1h-1zM12 2h2v1h-2zM0 3h1v1h-1zM5 3h2v1h-2zM11 3h1v1h-1zM14 3h2v1h-2z"></path><path fill="#6abe4b" d="M3 2h1v1h-1zM8 2h2v1h-2zM1 3h4v1h-4zM7 3h4v1h-4zM12 3h2v1h-2zM0 4h16v1h-16z"></path></g></pattern><pattern id="qg0g" width="64" height="64" patternUnits="userSpaceOnUse"><g transform="scale(4)"><path fill="#6abe4b" d="M0 0h16v1h-16zM0 1h3v1h-3zM4 1h12v1h-12zM0 2h13v1h-13zM14 2h2v1h-2zM0 3h12v1h-12zM14 3h2v1h-2zM0 4h16v1h-16zM0 5h1v1h-1zM2 5h14v1h-14zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h12v1h-12zM0 7h16v1h-16zM2 8h3v1h-3zM7 8h3v1h-3zM11 8h1v1h-1zM13 8h3v1h-3zM4 9h1v1h-1zM6 9h2v1h-2zM9 9h1v1h-1zM11 9h1v1h-1zM14 9h2v1h-2zM0 10h2v1h-2zM6 10h1v1h-1zM8 10h8v1h-8zM0 11h4v1h-4zM6 11h1v1h-1zM8 11h8v1h-8zM0 12h7v1h-7zM9 12h4v1h-4zM14 12h2v1h-2zM0 13h11v1h-11zM13 13h3v1h-3zM0 14h12v1h-12zM13 14h3v1h-3zM0 15h4v1h-4zM5 15h11v1h-11z"></path><path fill="#4c9a35" d="M3 1h1v1h-1zM12 3h1v1h-1zM3 6h1v1h-1zM0 8h1v1h-1zM6 8h1v1h-1zM0 9h1v1h-1zM8 9h1v1h-1zM13 9h1v1h-1zM2 10h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM13 12h1v1h-1zM11 13h2v1h-2zM12 14h1v1h-1zM4 15h1v1h-1z"></path><path fill="#8fd664" d="M13 2h1v1h-1zM13 3h1v1h-1zM1 5h1v1h-1zM1 6h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM1 9h3v1h-3zM5 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM3 10h2v1h-2zM4 11h2v1h-2zM7 11h1v1h-1zM7 12h2v1h-2z"></path></g></pattern><pattern id="qg0d" width="64" height="32" patternUnits="userSpaceOnUse"><g transform="scale(4)"><path fill="#9a5f2e" d="M0 0h16v1h-16zM0 1h16v1h-16zM0 2h9v1h-9zM13 2h3v1h-3zM0 3h9v1h-9zM10 3h1v1h-1zM12 3h4v1h-4zM0 4h10v1h-10zM12 4h4v1h-4zM0 5h3v1h-3zM5 5h5v1h-5zM11 5h1v1h-1zM15 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM9 6h3v1h-3zM14 6h2v1h-2zM1 7h6v1h-6zM8 7h8v1h-8z"></path><path fill="#b87a42" d="M9 2h4v1h-4zM10 4h2v1h-2zM3 5h2v1h-2zM12 5h3v1h-3zM0 6h2v1h-2zM7 6h2v1h-2z"></path><path fill="#6e3d16" d="M9 3h1v1h-1zM11 3h1v1h-1zM10 5h1v1h-1zM3 6h1v1h-1zM12 6h2v1h-2zM0 7h1v1h-1zM7 7h1v1h-1z"></path></g></pattern></defs><rect width="100%" height="20" fill="url(#qg0e)"></rect><rect y="20" width="100%" height="56" fill="url(#qg0g)"></rect><rect y="76" width="100%" height="4" fill="#3a2210"></rect><rect y="80" width="100%" height="28" fill="url(#qg0d)"></rect></svg></div>
+</header>
+
+<main style="max-width: 1120px; margin: 0 auto; padding: 64px 24px 96px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+
+<div style="flex: 999 1 600px; min-width: 0; display: flex; flex-direction: column; gap: 40px">
+
+<div class="video" data-yt="Akbm5f5KnpA">
+<div class="video-frame">
+<img src="assets/images/code-blue/player-view.png" alt="Player view in VR: a nurse uses a bag valve mask on the patient in the emergency room" class="slot" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; box-sizing: border-box">
+<button type="button" class="btn btn-go video-play" aria-label="Play the video"><svg aria-hidden="true" width="48" height="54" viewBox="0 0 8 9" shape-rendering="crispEdges" style="display: block"><path fill="#3a2210" d="M2 0h1v1h-1zM2 1h2v1h-2zM2 2h1v1h-1zM4 2h1v1h-1zM2 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM2 5h1v1h-1zM5 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM2 7h2v1h-2zM2 8h1v1h-1z"></path><path fill="#fff4d6" d="M3 2h1v1h-1zM3 3h2v1h-2zM3 4h3v1h-3zM3 5h2v1h-2zM3 6h1v1h-1z"></path></svg></button>
+</div>
+<a href="https://youtu.be/Akbm5f5KnpA" class="btn btn-alt" target="_blank" rel="noopener" style="font-size: 18px">Watch on YouTube ▸</a>
+</div>
+
+
+
+<section class="paper" style="padding: 40px">
+<h2 class="px h2" style="font-size: 34px; margin-bottom: 16px">Quest Description</h2>
+<p style="margin: 0 0 14px; font-size: 18px; line-height: 1.7"><strong>Code Blue</strong> is a high-fidelity VR training simulation made with the Institute of Mental Health (IMH). It lets nurses practise emergency procedures, teamwork and decision-making in a safe, repeatable and risk-free virtual emergency room, either as a multiplayer team or alone in a solo practice mode.</p>
+<p style="margin: 0 0 14px; font-size: 18px; line-height: 1.7">Our team of eight, four artists and four programmers, built on an existing project. We reworked the choking scenario, added a working defibrillator machine and new roles, and improved the cardiac arrest scenario.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">As a programmer, I built the <strong>new medical props</strong>: how they spawn and how players pick them up and use them in VR. I also built the <strong>warning system</strong> that flags wrong steps, the <strong>game end conditions</strong>, and the <strong>client lobby UI</strong> that players use to join a session.</p>
+</section>
+
+<section class="paper" style="padding: 40px">
+<h2 class="px h2" style="font-size: 34px; margin-bottom: 20px">Features</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 17px; line-height: 1.6"><li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: 0 0 14px; height: 14px; margin-top: 5px; background: #5cb83a; border: 2px solid #3a2210; box-shadow: inset 3px 3px 0 #9be36a"></span><span>Multiplayer VR sessions for a nursing team, plus a solo practice mode with tutorial posters</span></li><li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: 0 0 14px; height: 14px; margin-top: 5px; background: #5cb83a; border: 2px solid #3a2210; box-shadow: inset 3px 3px 0 #9be36a"></span><span>Choking and cardiac arrest scenarios</span></li><li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: 0 0 14px; height: 14px; margin-top: 5px; background: #5cb83a; border: 2px solid #3a2210; box-shadow: inset 3px 3px 0 #9be36a"></span><span>A working defibrillator machine with accurate heart rhythm timing</span></li><li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: 0 0 14px; height: 14px; margin-top: 5px; background: #5cb83a; border: 2px solid #3a2210; box-shadow: inset 3px 3px 0 #9be36a"></span><span>New medical props with VR grab-and-use interactions</span></li><li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: 0 0 14px; height: 14px; margin-top: 5px; background: #5cb83a; border: 2px solid #3a2210; box-shadow: inset 3px 3px 0 #9be36a"></span><span>Warning system for wrong steps, game end conditions</span></li><li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: 0 0 14px; height: 14px; margin-top: 5px; background: #5cb83a; border: 2px solid #3a2210; box-shadow: inset 3px 3px 0 #9be36a"></span><span>A replay system to review a session afterwards, and a facilitator screen that switches between players' views</span></li></ul>
+</section>
+
+
+<section>
+<h2 class="px h2" style="font-size: 34px; margin-bottom: 20px">Screenshots</h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px"><img src="assets/images/code-blue/solo-room.png" alt="Solo mode room with the patient on a bed and tutorial posters on the wall" class="slot" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; box-sizing: border-box"><img src="assets/images/code-blue/lobby-ui.png" alt="Join Lobby screen for entering the server IP, with a how-to poster" class="slot" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; box-sizing: border-box"><img src="assets/images/code-blue/drawer-top-view.png" alt="Top view of a crash cart drawer full of airway equipment" class="slot" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; box-sizing: border-box"><img src="assets/images/code-blue/posters.png" alt="Instruction posters for the Magill forceps, laryngoscope, defib pads and other props" class="slot" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; box-sizing: border-box"><img src="assets/images/code-blue/game-poster.png" alt="Code Blue game poster: three nurses in VR headsets around a patient" class="slot" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #0b1d22; box-sizing: border-box"></div>
+</section>
+
+</div>
+
+<aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<div class="wood" style="padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h2 class="px" style="margin: 0; font-size: 28px; color: #fff4d6; text-shadow: 3px 3px 0 #3a2210">Quest Info</h2>
+<div class="slot" style="padding: 18px; display: flex; flex-direction: column; gap: 14px">
+<div><div class="px" style="font-size: 15px; color: #8b5a2b">WHEN</div><div style="font-size: 17px; font-weight: 700">Mar – May 2026</div></div>
+<div><div class="px" style="font-size: 15px; color: #8b5a2b">ROLE</div><div style="font-size: 17px; font-weight: 700">Programmer</div></div>
+<div><div class="px" style="font-size: 15px; color: #8b5a2b">PARTY</div><div style="font-size: 17px; font-weight: 700">Team of 8 (4 artists, 4 programmers)</div></div>
+<div><div class="px" style="font-size: 15px; color: #8b5a2b">PLATFORM</div><div style="font-size: 17px; font-weight: 700">VR headset (multiplayer over local Wi-Fi)</div></div>
+</div>
+</div>
+<div class="paper" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<h2 class="px" style="margin: 0; font-size: 26px; color: #3a2210">Rewards Earned</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="tag">VR interaction</span><span class="tag">Multiplayer networking</span><span class="tag">UI and UX</span><span class="tag">Working with a real client</span><span class="tag">Playtesting with real users</span></div>
+</div>
+</aside>
+
+</main>
+
+<nav style="max-width: 1120px; margin: 0 auto; padding: 0 24px 96px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px">
+<a href="quest-first-website.html" class="btn btn-alt">◂ My First Website</a>
+<a href="quest-mining-game.html" class="btn btn-alt">Procedural Mining Game ▸</a>
+</nav>
+
+<footer style="position: relative">
+<svg aria-hidden="true" width="100%" height="108" shape-rendering="crispEdges" style="display: block"><defs><pattern id="qf0e" width="64" height="20" patternUnits="userSpaceOnUse"><g transform="scale(4)"><path fill="#2c5e1f" d="M3 0h1v1h-1zM8 0h2v1h-2zM1 1h2v1h-2zM4 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM12 1h2v1h-2zM0 2h1v1h-1zM5 2h2v1h-2zM11 2h1v1h-1zM14 2h2v1h-2z"></path><path fill="#8fd664" d="M3 1h1v1h-1zM8 1h2v1h-2zM1 2h2v1h-2zM4 2h1v1h-1zM7 2h1v1h-1zM10 2h1v1h-1zM12 2h2v1h-2zM0 3h1v1h-1zM5 3h2v1h-2zM11 3h1v1h-1zM14 3h2v1h-2z"></path><path fill="#6abe4b" d="M3 2h1v1h-1zM8 2h2v1h-2zM1 3h4v1h-4zM7 3h4v1h-4zM12 3h2v1h-2zM0 4h16v1h-16z"></path></g></pattern><pattern id="qf0g" width="64" height="64" patternUnits="userSpaceOnUse"><g transform="scale(4)"><path fill="#6abe4b" d="M0 0h16v1h-16zM0 1h3v1h-3zM4 1h12v1h-12zM0 2h13v1h-13zM14 2h2v1h-2zM0 3h12v1h-12zM14 3h2v1h-2zM0 4h16v1h-16zM0 5h1v1h-1zM2 5h14v1h-14zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h12v1h-12zM0 7h16v1h-16zM2 8h3v1h-3zM7 8h3v1h-3zM11 8h1v1h-1zM13 8h3v1h-3zM4 9h1v1h-1zM6 9h2v1h-2zM9 9h1v1h-1zM11 9h1v1h-1zM14 9h2v1h-2zM0 10h2v1h-2zM6 10h1v1h-1zM8 10h8v1h-8zM0 11h4v1h-4zM6 11h1v1h-1zM8 11h8v1h-8zM0 12h7v1h-7zM9 12h4v1h-4zM14 12h2v1h-2zM0 13h11v1h-11zM13 13h3v1h-3zM0 14h12v1h-12zM13 14h3v1h-3zM0 15h4v1h-4zM5 15h11v1h-11z"></path><path fill="#4c9a35" d="M3 1h1v1h-1zM12 3h1v1h-1zM3 6h1v1h-1zM0 8h1v1h-1zM6 8h1v1h-1zM0 9h1v1h-1zM8 9h1v1h-1zM13 9h1v1h-1zM2 10h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM13 12h1v1h-1zM11 13h2v1h-2zM12 14h1v1h-1zM4 15h1v1h-1z"></path><path fill="#8fd664" d="M13 2h1v1h-1zM13 3h1v1h-1zM1 5h1v1h-1zM1 6h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM1 9h3v1h-3zM5 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM3 10h2v1h-2zM4 11h2v1h-2zM7 11h1v1h-1zM7 12h2v1h-2z"></path></g></pattern><pattern id="qf0d" width="64" height="32" patternUnits="userSpaceOnUse"><g transform="scale(4)"><path fill="#9a5f2e" d="M0 0h16v1h-16zM0 1h16v1h-16zM0 2h9v1h-9zM13 2h3v1h-3zM0 3h9v1h-9zM10 3h1v1h-1zM12 3h4v1h-4zM0 4h10v1h-10zM12 4h4v1h-4zM0 5h3v1h-3zM5 5h5v1h-5zM11 5h1v1h-1zM15 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM9 6h3v1h-3zM14 6h2v1h-2zM1 7h6v1h-6zM8 7h8v1h-8z"></path><path fill="#b87a42" d="M9 2h4v1h-4zM10 4h2v1h-2zM3 5h2v1h-2zM12 5h3v1h-3zM0 6h2v1h-2zM7 6h2v1h-2z"></path><path fill="#6e3d16" d="M9 3h1v1h-1zM11 3h1v1h-1zM10 5h1v1h-1zM3 6h1v1h-1zM12 6h2v1h-2zM0 7h1v1h-1zM7 7h1v1h-1z"></path></g></pattern></defs><rect width="100%" height="20" fill="url(#qf0e)"></rect><rect y="20" width="100%" height="56" fill="url(#qf0g)"></rect><rect y="76" width="100%" height="4" fill="#3a2210"></rect><rect y="80" width="100%" height="28" fill="url(#qf0d)"></rect></svg>
+<p class="px" style="position: absolute; left: 0; right: 0; top: 40px; margin: 0; text-align: center; font-size: 20px; color: #fff4d6; text-shadow: 2px 0 0 #3a2210, -2px 0 0 #3a2210, 0 2px 0 #3a2210, 0 -2px 0 #3a2210">Thanks for playing! · © 2026 Poo Shao Jie</p>
+</footer>
+
+</div>
+</body>
+</html>
